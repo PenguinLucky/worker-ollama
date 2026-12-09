@@ -74,6 +74,9 @@ mkdir -p "$HUGGINGFACE_HUB_CACHE" 2>/dev/null || true
 echo "Ollama store: $OLLAMA_MODELS"
 echo "HF cache — read: $RUNPOD_MODEL_CACHE_DIR | write: $HUGGINGFACE_HUB_CACHE"
 
+echo "Ollama version:"
+ollama --version
+
 ollama serve &
 
 echo "Waiting for Ollama server to be ready..."
